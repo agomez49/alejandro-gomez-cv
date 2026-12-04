@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agomez49.github.io/alejandro-gomez-cv/sitemap.xml
