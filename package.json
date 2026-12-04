@@ -1,0 +1,17 @@
+{
+  "name": "alejandro-gomez-cv",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Professional CV website for Alejandro Gómez",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --base /alejandro-gomez-cv/",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^6.3.5"
+  }
+}
